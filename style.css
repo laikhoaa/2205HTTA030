@@ -1,0 +1,26 @@
+/* Bước 5: File style.css tùy chỉnh */
+
+/* * Thêm hiệu ứng "nổi" lên cho các Card (Bài viết) 
+ * khi người dùng di chuột vào.
+ */
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+    transition: all 0.2s ease-in-out;
+}
+
+/* * Tùy chỉnh cho thẻ <textarea> trong form 
+ * để trông "pro" hơn một chút.
+ */
+textarea.form-control {
+    min-height: 120px; /* Chiều cao tối thiểu lớn hơn một chút */
+    resize: vertical;  /* Chỉ cho phép người dùng kéo dọc, không kéo ngang */
+}
+
+/* * Tinh chỉnh nhỏ cho Navbar 
+ * (ví dụ: làm cho nó đậm hơn nếu bạn dùng theme sáng) 
+ */
+/* .navbar {
+    border-bottom: 2px solid rgba(0,0,0,0.1);
+} 
+*/
